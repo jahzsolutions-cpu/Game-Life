@@ -1,0 +1,7 @@
+{
+  "name": "SISTEMA: Gamificação da Vida",
+  "description": "Uma plataforma de evolução pessoal estilo RPG Solo Leveling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
